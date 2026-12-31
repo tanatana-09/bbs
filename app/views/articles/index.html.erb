@@ -7,8 +7,9 @@
 <table>
   <thead>
     <tr>
-      <th>Name</th>
+      <th>名前</th>
       <th>Content</th>
+      <th>投稿日時</th>
       <th>View</th>
     </tr>
   </thead>
@@ -18,6 +19,7 @@
       <tr>
         <td><%= article.name %></td>
         <td><%= article.content%></td>
+        <td><%= article.created_at %></td>
         <td><%= link_to "View", article_path(article) %></td>
       </tr>
     <% end%>

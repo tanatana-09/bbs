@@ -1,10 +1,14 @@
 <div id="<%= dom_id article %>">
   <div>
-    <strong>Name</strong>
+    <strong>名前</strong>
     <%= article.name%>
   </div>
   <div>
     <strong>Content:</strong>
     <%= article.content %>
+  </div>
+  <div>
+    <strong>投稿日時：</strong>
+    <%= article.created_at %>
   </div>
 </div>
